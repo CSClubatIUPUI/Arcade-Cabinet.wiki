@@ -94,3 +94,7 @@ The metadata file informs our menu on how to display and run your game. Read abo
   > Make sure to duplicate the executable for both `start[n]` commands if your game should run as player-count-agnostic by default
 * `start2`: executable, with path from your root game folder, in order to run your game in two-player mode
   > Make sure to duplicate the executable for both `start[n]` commands if your game should run as player-count-agnostic by default
+
+# Submitting your game
+
+// TODO: describe PR process
