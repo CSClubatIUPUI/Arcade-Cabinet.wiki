@@ -84,8 +84,8 @@ The metadata file informs our menu on how to display and run your game. Read abo
 // TODO: turn this into a table
 
 * `name` (required): This is the name or title of your game
-*`credits` (optional): This is a list of developers, authors, and contributors to your game. This is **not** how you should officially credit others, simply where you can list the main contributors during development.
-*`description` (optional): Give a short description of your game story, mechanics, and goals. This is like a text-trailer of your game, **not** your official instructions
+* `credits` (optional): This is a list of developers, authors, and contributors to your game. This is **not** how you should officially credit others, simply where you can list the main contributors during development.
+* `description` (optional): Give a short description of your game story, mechanics, and goals. This is like a text-trailer of your game, **not** your official instructions
 * `language` (optional): Language/engine your game was written with
 * `logoPath` (required): Path to the logo you want to use in our menu system. The path should start from your game directory. (eg "assets/logo.png" will be used as "games/your-game/assets/logo.png")
 * `instructions` (required): A string using our custom instruction syntax (dynamic menu mappings from above) to tell the user how to play your game.
